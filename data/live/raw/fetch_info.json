@@ -23,9 +23,9 @@
  "fuentes_extra": {
   "MODIS_NRT": {
    "ok": true,
-   "filas": 39,
+   "filas": 47,
    "fecha_min": "2026-11-28",
-   "fecha_max": "2026-11-28"
+   "fecha_max": "2026-11-29"
   },
   "GOES_NRT": {
    "ok": true,
@@ -45,5 +45,5 @@
    "error": "descarga fallida (HTTPError)"
   }
  },
- "descargado_utc": "2026-11-29T04:15:21Z"
+ "descargado_utc": "2026-11-29T04:30:22Z"
 }
