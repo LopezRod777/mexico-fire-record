@@ -17,19 +17,19 @@
    "filas": 528,
    "fecha_min": "2026-11-29",
    "fecha_max": "2026-11-30",
-   "ultima_hora_utc_del_ultimo_dia": "0946"
+   "ultima_hora_utc_del_ultimo_dia": "0945"
   }
  },
  "fuentes_extra": {
   "MODIS_NRT": {
    "ok": true,
-   "filas": 36,
+   "filas": 50,
    "fecha_min": "2026-11-29",
    "fecha_max": "2026-11-30"
   },
   "GOES_NRT": {
    "ok": true,
-   "filas": 649,
+   "filas": 659,
    "fecha_min": "2026-11-29",
    "fecha_max": "2026-11-30"
   },
@@ -46,5 +46,5 @@
    "bytes": 927
   }
  },
- "descargado_utc": "2026-11-30T11:45:23Z"
+ "descargado_utc": "2026-11-30T12:00:29Z"
 }
