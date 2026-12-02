@@ -14,10 +14,10 @@
    "ultima_hora_utc_del_ultimo_dia": "0826"
   },
   "VIIRS_NOAA21_NRT": {
-   "filas": 890,
+   "filas": 949,
    "fecha_min": "2026-12-01",
    "fecha_max": "2026-12-02",
-   "ultima_hora_utc_del_ultimo_dia": "0731"
+   "ultima_hora_utc_del_ultimo_dia": "0910"
   }
  },
  "fuentes_extra": {
@@ -29,7 +29,7 @@
   },
   "GOES_NRT": {
    "ok": true,
-   "filas": 2767,
+   "filas": 2777,
    "fecha_min": "2026-12-01",
    "fecha_max": "2026-12-02"
   },
@@ -45,5 +45,5 @@
    "error": "descarga fallida (HTTPError)"
   }
  },
- "descargado_utc": "2026-12-02T09:00:31Z"
+ "descargado_utc": "2026-12-02T09:15:26Z"
 }
