@@ -14,7 +14,7 @@
    "ultima_hora_utc_del_ultimo_dia": "0946"
   },
   "VIIRS_NOAA21_NRT": {
-   "filas": 353,
+   "filas": 510,
    "fecha_min": "2026-12-02",
    "fecha_max": "2026-12-02",
    "ultima_hora_utc_del_ultimo_dia": "2025"
@@ -29,7 +29,7 @@
   },
   "GOES_NRT": {
    "ok": true,
-   "filas": 2753,
+   "filas": 2779,
    "fecha_min": "2026-12-02",
    "fecha_max": "2026-12-03"
   },
@@ -46,5 +46,5 @@
    "bytes": 927
   }
  },
- "descargado_utc": "2026-12-03T12:00:25Z"
+ "descargado_utc": "2026-12-03T12:15:25Z"
 }
