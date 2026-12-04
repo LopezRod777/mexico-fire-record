@@ -29,9 +29,9 @@
   },
   "GOES_NRT": {
    "ok": true,
-   "filas": 2203,
+   "filas": 2262,
    "fecha_min": "2026-12-03",
-   "fecha_max": "2026-12-03"
+   "fecha_max": "2026-12-04"
   },
   "HMS_SMOKE_AYER": {
    "ok": true,
@@ -45,5 +45,5 @@
    "error": "descarga fallida (HTTPError)"
   }
  },
- "descargado_utc": "2026-12-04T00:15:33Z"
+ "descargado_utc": "2026-12-04T00:30:32Z"
 }
