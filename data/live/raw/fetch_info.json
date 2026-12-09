@@ -29,7 +29,7 @@
   },
   "GOES_NRT": {
    "ok": true,
-   "filas": 905,
+   "filas": 907,
    "fecha_min": "2026-12-08",
    "fecha_max": "2026-12-09"
   },
@@ -45,5 +45,5 @@
    "error": "descarga fallida (HTTPError)"
   }
  },
- "descargado_utc": "2026-12-09T05:30:24Z"
+ "descargado_utc": "2026-12-09T05:45:23Z"
 }
