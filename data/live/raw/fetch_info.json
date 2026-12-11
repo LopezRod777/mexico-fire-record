@@ -17,7 +17,7 @@
    "filas": 979,
    "fecha_min": "2026-12-10",
    "fecha_max": "2026-12-11",
-   "ultima_hora_utc_del_ultimo_dia": "0940"
+   "ultima_hora_utc_del_ultimo_dia": "0941"
   }
  },
  "fuentes_extra": {
@@ -45,5 +45,5 @@
    "error": "descarga fallida (HTTPError)"
   }
  },
- "descargado_utc": "2026-12-11T11:30:20Z"
+ "descargado_utc": "2026-12-11T11:45:22Z"
 }
