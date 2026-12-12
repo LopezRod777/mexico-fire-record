@@ -29,7 +29,7 @@
   },
   "GOES_NRT": {
    "ok": true,
-   "filas": 3571,
+   "filas": 3609,
    "fecha_min": "2026-12-11",
    "fecha_max": "2026-12-12"
   },
@@ -46,5 +46,5 @@
    "bytes": 11608
   }
  },
- "descargado_utc": "2026-12-12T18:30:24Z"
+ "descargado_utc": "2026-12-12T18:45:19Z"
 }
