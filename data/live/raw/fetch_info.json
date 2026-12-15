@@ -17,7 +17,7 @@
    "filas": 1046,
    "fecha_min": "2026-12-14",
    "fecha_max": "2026-12-15",
-   "ultima_hora_utc_del_ultimo_dia": "2121"
+   "ultima_hora_utc_del_ultimo_dia": "2122"
   }
  },
  "fuentes_extra": {
@@ -29,7 +29,7 @@
   },
   "GOES_NRT": {
    "ok": true,
-   "filas": 4245,
+   "filas": 4292,
    "fecha_min": "2026-12-14",
    "fecha_max": "2026-12-15"
   },
@@ -45,5 +45,5 @@
    "bytes": 12669
   }
  },
- "descargado_utc": "2026-12-15T23:00:25Z"
+ "descargado_utc": "2026-12-15T23:15:29Z"
 }
