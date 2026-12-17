@@ -8,10 +8,10 @@
  "day_range": 2,
  "fuentes": {
   "VIIRS_NOAA20_NRT": {
-   "filas": 1336,
+   "filas": 1339,
    "fecha_min": "2026-12-16",
    "fecha_max": "2026-12-17",
-   "ultima_hora_utc_del_ultimo_dia": "2001"
+   "ultima_hora_utc_del_ultimo_dia": "2142"
   },
   "VIIRS_NOAA21_NRT": {
    "filas": 1207,
@@ -29,7 +29,7 @@
   },
   "GOES_NRT": {
    "ok": true,
-   "filas": 4004,
+   "filas": 4156,
    "fecha_min": "2026-12-16",
    "fecha_max": "2026-12-17"
   },
@@ -42,9 +42,9 @@
   "HMS_SMOKE_HOY": {
    "ok": true,
    "fecha": "2026-12-17",
-   "poligonos": 21,
-   "bytes": 9525
+   "poligonos": 51,
+   "bytes": 19973
   }
  },
- "descargado_utc": "2026-12-17T21:30:29Z"
+ "descargado_utc": "2026-12-17T21:45:30Z"
 }
