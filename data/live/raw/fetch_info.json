@@ -23,13 +23,13 @@
  "fuentes_extra": {
   "MODIS_NRT": {
    "ok": true,
-   "filas": 92,
+   "filas": 102,
    "fecha_min": "2026-12-17",
    "fecha_max": "2026-12-18"
   },
   "GOES_NRT": {
    "ok": true,
-   "filas": 3762,
+   "filas": 3793,
    "fecha_min": "2026-12-17",
    "fecha_max": "2026-12-18"
   },
@@ -42,9 +42,9 @@
   "HMS_SMOKE_HOY": {
    "ok": true,
    "fecha": "2026-12-18",
-   "poligonos": 50,
-   "bytes": 18940
+   "poligonos": 75,
+   "bytes": 30459
   }
  },
- "descargado_utc": "2026-12-18T22:30:25Z"
+ "descargado_utc": "2026-12-18T22:45:29Z"
 }
