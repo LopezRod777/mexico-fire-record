@@ -17,7 +17,7 @@
    "filas": 800,
    "fecha_min": "2026-12-17",
    "fecha_max": "2026-12-18",
-   "ultima_hora_utc_del_ultimo_dia": "0910"
+   "ultima_hora_utc_del_ultimo_dia": "0911"
   }
  },
  "fuentes_extra": {
@@ -29,7 +29,7 @@
   },
   "GOES_NRT": {
    "ok": true,
-   "filas": 2813,
+   "filas": 2814,
    "fecha_min": "2026-12-17",
    "fecha_max": "2026-12-18"
   },
@@ -37,7 +37,7 @@
    "ok": true,
    "fecha": "2026-12-17",
    "poligonos": 99,
-   "bytes": 36234
+   "bytes": 34320
   },
   "HMS_SMOKE_HOY": {
    "ok": false,
@@ -45,5 +45,5 @@
    "error": "descarga fallida (HTTPError)"
   }
  },
- "descargado_utc": "2026-12-18T11:00:48Z"
+ "descargado_utc": "2026-12-18T11:15:27Z"
 }
