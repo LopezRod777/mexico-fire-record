@@ -40,10 +40,11 @@
    "bytes": 34320
   },
   "HMS_SMOKE_HOY": {
-   "ok": false,
+   "ok": true,
    "fecha": "2026-12-18",
-   "error": "descarga fallida (HTTPError)"
+   "poligonos": 0,
+   "bytes": 927
   }
  },
- "descargado_utc": "2026-12-18T11:30:32Z"
+ "descargado_utc": "2026-12-18T11:45:30Z"
 }
