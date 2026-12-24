@@ -29,7 +29,7 @@
   },
   "GOES_NRT": {
    "ok": true,
-   "filas": 5075,
+   "filas": 5093,
    "fecha_min": "2026-12-23",
    "fecha_max": "2026-12-24"
   },
@@ -37,7 +37,7 @@
    "ok": true,
    "fecha": "2026-12-23",
    "poligonos": 52,
-   "bytes": 21675
+   "bytes": 21730
   },
   "HMS_SMOKE_HOY": {
    "ok": false,
@@ -45,5 +45,5 @@
    "error": "descarga fallida (HTTPError)"
   }
  },
- "descargado_utc": "2026-12-24T11:15:25Z"
+ "descargado_utc": "2026-12-24T11:30:33Z"
 }
