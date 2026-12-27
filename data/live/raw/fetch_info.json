@@ -23,15 +23,15 @@
  "fuentes_extra": {
   "MODIS_NRT": {
    "ok": true,
-   "filas": 15,
+   "filas": 16,
    "fecha_min": "2026-12-26",
    "fecha_max": "2026-12-26"
   },
   "GOES_NRT": {
    "ok": true,
-   "filas": 1044,
+   "filas": 1063,
    "fecha_min": "2026-12-26",
-   "fecha_max": "2026-12-26"
+   "fecha_max": "2026-12-27"
   },
   "HMS_SMOKE_AYER": {
    "ok": true,
@@ -45,5 +45,5 @@
    "error": "descarga fallida (HTTPError)"
   }
  },
- "descargado_utc": "2026-12-27T00:00:26Z"
+ "descargado_utc": "2026-12-27T00:15:26Z"
 }
