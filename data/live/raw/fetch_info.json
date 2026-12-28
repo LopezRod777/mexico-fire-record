@@ -14,10 +14,10 @@
    "ultima_hora_utc_del_ultimo_dia": "1955"
   },
   "VIIRS_NOAA21_NRT": {
-   "filas": 1189,
+   "filas": 1365,
    "fecha_min": "2026-12-27",
    "fecha_max": "2026-12-28",
-   "ultima_hora_utc_del_ultimo_dia": "1857"
+   "ultima_hora_utc_del_ultimo_dia": "2038"
   }
  },
  "fuentes_extra": {
@@ -29,7 +29,7 @@
   },
   "GOES_NRT": {
    "ok": true,
-   "filas": 3239,
+   "filas": 3315,
    "fecha_min": "2026-12-27",
    "fecha_max": "2026-12-28"
   },
@@ -42,9 +42,9 @@
   "HMS_SMOKE_HOY": {
    "ok": true,
    "fecha": "2026-12-28",
-   "poligonos": 29,
-   "bytes": 10120
+   "poligonos": 39,
+   "bytes": 14216
   }
  },
- "descargado_utc": "2026-12-28T20:30:31Z"
+ "descargado_utc": "2026-12-28T20:45:37Z"
 }
