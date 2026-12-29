@@ -8,14 +8,14 @@
  "day_range": 2,
  "fuentes": {
   "VIIRS_NOAA20_NRT": {
-   "filas": 1526,
-   "fecha_min": "2026-12-27",
+   "filas": 905,
+   "fecha_min": "2026-12-28",
    "fecha_max": "2026-12-28",
    "ultima_hora_utc_del_ultimo_dia": "2135"
   },
   "VIIRS_NOAA21_NRT": {
-   "filas": 1373,
-   "fecha_min": "2026-12-27",
+   "filas": 794,
+   "fecha_min": "2026-12-28",
    "fecha_max": "2026-12-28",
    "ultima_hora_utc_del_ultimo_dia": "2038"
   }
@@ -23,28 +23,27 @@
  "fuentes_extra": {
   "MODIS_NRT": {
    "ok": true,
-   "filas": 76,
-   "fecha_min": "2026-12-27",
+   "filas": 23,
+   "fecha_min": "2026-12-28",
    "fecha_max": "2026-12-28"
   },
   "GOES_NRT": {
    "ok": true,
-   "filas": 4174,
-   "fecha_min": "2026-12-27",
+   "filas": 2646,
+   "fecha_min": "2026-12-28",
    "fecha_max": "2026-12-28"
   },
   "HMS_SMOKE_AYER": {
    "ok": true,
-   "fecha": "2026-12-27",
-   "poligonos": 43,
-   "bytes": 23233
-  },
-  "HMS_SMOKE_HOY": {
-   "ok": true,
    "fecha": "2026-12-28",
    "poligonos": 112,
    "bytes": 48317
+  },
+  "HMS_SMOKE_HOY": {
+   "ok": false,
+   "fecha": "2026-12-29",
+   "error": "descarga fallida (HTTPError)"
   }
  },
- "descargado_utc": "2026-12-28T23:45:32Z"
+ "descargado_utc": "2026-12-29T00:03:06Z"
 }
