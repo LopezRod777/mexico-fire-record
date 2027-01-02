@@ -29,7 +29,7 @@
   },
   "GOES_NRT": {
    "ok": true,
-   "filas": 5651,
+   "filas": 5743,
    "fecha_min": "2027-01-01",
    "fecha_max": "2027-01-02"
   },
@@ -43,8 +43,8 @@
    "ok": true,
    "fecha": "2027-01-02",
    "poligonos": 4,
-   "bytes": 3839
+   "bytes": 3810
   }
  },
- "descargado_utc": "2027-01-02T18:30:26Z"
+ "descargado_utc": "2027-01-02T18:45:26Z"
 }
